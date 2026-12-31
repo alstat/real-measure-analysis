@@ -27,11 +27,24 @@
   ],
 )
 
-#theorem(title: "Divisibility of sums")[
-  If $b divides a$ and $b divides c$, then $b divides (a + c)$.
-] <thm-divisibility>
-
-As shown in @thm-divisibility, divisibility is preserved under addition.
+#let lemma(body, title: none) = figure(
+  kind: "lemma",
+  supplement: [Lemma],
+  numbering: "1",
+  block(
+    width: 100%,
+    fill: luma(245),
+    inset: 10pt,
+    radius: 4pt,
+  )[
+    #set align(left)
+    #context strong[
+      Lemma #counter(figure.where(kind: "lemma")).display("1")#if title != none [ (#title)].
+    ]
+    #parbreak()
+    #body
+  ],
+)
 
 #let proof(body) = block(width: 100%)[
   #emph[Proof.] #body
