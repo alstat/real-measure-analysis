@@ -1,11 +1,19 @@
 #import "../style.typ": *
 
 = Introduction
-Mathematics is the science of studying the universe by representing objects accurately through logic and reasoning. It builds its foundations from the basic definitions or axioms which then becomes the basis for building future results through deductive reasoning and logic. It is therefore a powerful tool for such study.
+Mathematics is the science of studying the universe by representing objects accurately through logic and reasoning. It builds its foundations from the basic definitions or axioms which then becomes the basis for building future results through deductive reasoning and logic. It is therefore a powerful tool for studying any discipline because of its flexibility.
 
 == Numbers
 At the very base of real analysis is of course the sets of numbers. To start with, the following are the definitions:
 
+#definition(title: "Natural Numbers")[
+  Let $bb(N)$ be the set of natural numbers defined as follows:
+  $
+    bb(N) := {1,2,3, dots}
+  $
+]
+
+However, $bb(N)$ is a limited domain for applying operations. Among such operations is the addition and subtraction. Hence, we extend this system into _integers_ defined below.
 #definition(title: "Integers")[
   Let $bb(Z)$ be the set of integers defined as follows:
   $
@@ -13,12 +21,16 @@ At the very base of real analysis is of course the sets of numbers. To start wit
   $
 ]
 
+The set of integers is close under addition, subtraction, and additive identity (zero). There are still limitations though, particularly when the operation involves multiplication and division. Hence, we extend this to rational numbers defined below.
+
 #definition(title: "Rational Numbers")[
   Let $bb(Q)$ be the set of rational numbers defined as follows:
   $
     bb(Q) := {frac(a, b): a, b in bb(Z), b != 0, "and" "gcd"(a, b) = 1}
   $
 ]
+
+As will be shown in the succeeding discussions particular in @thm-noQ-2, however, we find that the sets of rational numbers cannot truly approximate the values of $sqrt(2)$. An example represantion of this in rational number is $frac(707, 500) = 1.414$. Unfortunately, we cannot truly have the exact value of $sqrt(2)$ in $bb(Q)$.
 
 #lemma(title: "Euclid's Lemma")[
   If a prime number $p$ divides the product of two integers $a dot b$, then $p$ must divide $a$ or $p$ divide $b$ (or both):
