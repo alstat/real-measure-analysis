@@ -66,6 +66,21 @@
   #body
 ]
 
+#let example-counter = counter("example")
+
+#let example(body, title: none) = block(
+  fill: luma(245),
+  inset: 10pt,
+  radius: 4pt,
+  width: 100%,
+)[
+  #example-counter.step()
+  #context strong[
+    Example #example-counter.display("1")#if title != none [ (#title)].
+  ]
+  #body
+]
+
 #let tip-counter = counter("tip")
 
 #let tip(body, title: none) = block(

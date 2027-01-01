@@ -40,6 +40,7 @@ Neither $bb(Z)$ nor $bb(N)$ is a field. The finite set ${0, 1, 2, 3, 4}$ is a fi
 
  - Addition: $3 + 4 = 7$, which leaves remainder 2. So in this field, $3 + 4 = 2$.
  - Multiplication: $3 dot 4 = 12$, which leaves remainder 2. So in this field, $3 dot 4 = 2$.
+ 
 As will be shown in the succeeding discussions particular in @thm-noQ-2, however, we find that the sets of rational numbers cannot truly approximate the values of $sqrt(2)$. An example represantion of this in rational number is $frac(707, 500) = 1.414$. Unfortunately, we cannot truly have the exact value of $sqrt(2)$ in $bb(Q)$.
 
 #lemma(title: "Euclid's Lemma")[
@@ -73,3 +74,36 @@ The first theorem we are going to tackle is the following:
   
   Sometimes it is also good practice to make the proof self-contained, hence we have this basic statement that is almost obvious in the proof: since $-2< -sqrt(2) < -1$ and $1 < sqrt(2) < 2$, then $k in.not bb(Z)$.
 ]
+
+== Sets
+In order to formally address future results, we have to start with a _set_, any collection of objects. A set is usually notated as capital letters, for example $A$. The objects in it are called _elements_ of the set $A$. So for a set $x$ in $A$, we write it as $x in A$. Also, if $x$ is not an element of $A$, we write it as $x in.not A$.
+
+Further, given two sets $A$ and $B$, we write their union as $A union B$, so that if $x in A union B$, then that would imply $x in A$ or $x in B$. Moreover, the _intersection_ of $A$ and $B$ is notated as $A inter B$, so that if $x in A inter B$, then $x in A$ and $x in B$. Finally, the _complement_ of a set $A subset.eq bb(Q)$ notated as $A^("c")$ is defined as follows:
+$
+  A^("c") := {x in bb(Q): x in.not A}.
+$
+
+For sets given as follows:
+$
+  A_1 &= bb(N) = {1,2,3, dots} \
+  A_2 &= {2, 3, 4, dots} \
+  A_3 &= {3, 4, 5, dots},
+$
+Or in general, for each $n in bb(N)$, define the set
+$
+  A_n = {n, n+1, n+2, dots}
+$
+The result is a nested chain of sets
+$
+  A_1 supset.eq A_2 supset.eq A_3 supset.eq A_4 supset.eq dots,
+$
+So that,
+$
+  union.big_(n=1)^(infinity) A_n = A_1 quad "and" quad inter.big_(n=1)^(infinity) A_n = emptyset.
+$
+
+== Functions
+#definition(title: "Function")[
+  Given two sets $A$ and $B$, a _function_ from $A$ to $B$ is a rule or mapping that takes each element of $x in A$ and associates with it a single element of $B$. In this case, we write $f: A -> B$. Given an element $x in A$, the expression $f(x)$ is used to represent element of $B$ associated with $x$ by $f$. The set $A$ is called the _domain_ of $f$. The _range_ of $f$ is not necessarily equal to $B$ but refers to the subset of $B$ given by ${y in B: y = f(x) "for some" x in A}$.
+]
+
