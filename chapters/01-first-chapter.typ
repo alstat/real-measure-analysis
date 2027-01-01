@@ -30,6 +30,16 @@ The set of integers is close under addition, subtraction, and additive identity 
   $
 ]
 
+Taken together, the properties of $bb(Q)$ make up what we called _field_ defined below:
+
+#definition(title: "Field")[
+  A field is any set where addition and multiplication are well-defined operations that are commutative, associative, and obey the familiar distributive property $a(b + c) = a b + a c$. There must be an additive identity, and every element must have an additive inverse. Finally, there must be multiplicative identity and multiplicative inverses must exist for all nonzero elements of the field.
+]
+
+Neither $bb(Z)$ nor $bb(N)$ is a field. The finite set ${0, 1, 2, 3, 4}$ is a field when addition and multiplications are computed modulo 5. This means that you add and multiply as usual, then keep only the remainder after dividing by 5. This way, every result is again one of $0, 1, 2, 3, 4$. For example,
+
+ - Addition: $3 + 4 = 7$, which leaves remainder 2. So in this field, $3 + 4 = 2$.
+ - Multiplication: $3 dot 4 = 12$, which leaves remainder 2. So in this field, $3 dot 4 = 2$.
 As will be shown in the succeeding discussions particular in @thm-noQ-2, however, we find that the sets of rational numbers cannot truly approximate the values of $sqrt(2)$. An example represantion of this in rational number is $frac(707, 500) = 1.414$. Unfortunately, we cannot truly have the exact value of $sqrt(2)$ in $bb(Q)$.
 
 #lemma(title: "Euclid's Lemma")[
